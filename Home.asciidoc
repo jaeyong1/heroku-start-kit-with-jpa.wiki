@@ -1,3 +1,5 @@
+원문 : https://docs.google.com/document/d/1PCeTGMyj5g1EAmKlcmEICWVhjtvmn9JeAwMhZ7G7qrg/edit
+
 <JPA에서 쓰는 형태로 데이터베이스 경로세팅>
 
 처음 heroku 받으면 계정 > 프로젝트 > Settings > Config var에 연동된 DB정보가 “DATABASE_URL”에 들어있음
